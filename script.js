@@ -110,7 +110,7 @@ async function loader() {
   gameObjects = [
     new GameObject("porta", null, 572, 30, 130, 140, false,true,"porta"),
     new GameObject("Caixa", null, 400, 300, 100, 100, true,true, "tension"),
-    new GameObject("Árvore", arvore, 800, 300, 120, 180, true,true, "dialogo"),
+    new GameObject("Árvore", null, 800, 300, 120, 180, true,true, "dialogo"),
     new GameObject("Porta", null, 1050, 200, 120, 180, true,true, "quiz"),
     new GameObject("Cartaz", null, 100, 250, 120, 120, true, true, "dodge"),
     new GameObject("Quadro de Fotos", null, 800, 740, 120, 120, true, true, "memory"),
